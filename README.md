@@ -7,6 +7,8 @@
 - Bubble Sort
 - Counting Sort
 - Quick Sort
+- DFS
+- BFS
 
 ## Data Structures 
 - Stack 
