@@ -9,6 +9,7 @@
 - Quick Sort
 - DFS
 - BFS
+- Dijkstra
 
 ## Data Structures 
 - Stack 
