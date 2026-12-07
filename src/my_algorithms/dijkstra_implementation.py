@@ -24,7 +24,10 @@ def get_path(previous, node, start):
     return path
 
 
-def djkstra(graph, start):
+def dijkstra(graph, start):
+    if start not in graph:
+        raise ValueError(f"Starting node '{start}' does not exist")
+
     # Initialization
     result: dict[str, int | float] = {
         node: 0 if node == start else math.inf
@@ -52,6 +55,6 @@ def djkstra(graph, start):
 
 
 if __name__ == "__main__":
-    distances, previous = djkstra(graph, "A")
+    distances, previous = dijkstra(graph, "A")
     print(distances)
     print(get_path(previous, "E", "A"))
