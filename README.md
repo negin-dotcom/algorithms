@@ -11,6 +11,7 @@
 - BFS
 - Dijkstra
 - Bellman-Ford
+- Floyd-Warshall
 
 ## Data Structures 
 - Stack 
