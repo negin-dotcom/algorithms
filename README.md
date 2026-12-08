@@ -10,6 +10,7 @@
 - DFS
 - BFS
 - Dijkstra
+- Bellman-Ford
 
 ## Data Structures 
 - Stack 
