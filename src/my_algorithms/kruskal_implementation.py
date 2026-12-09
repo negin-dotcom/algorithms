@@ -71,13 +71,16 @@ def kruskal(graph):
                 break
 
     if len(mst) != len(graph) - 1:   
-        raise ValueError("graph is diconnected")
+        raise ValueError("graph is disconnected")
 
     total_weight = sum(weight for _, _, weight in mst)
 
     return mst, total_weight
 
 
-result, total_weight = kruskal(graph)
-print(result)
-print(total_weight)
+if __name__ == "__main__":
+    result, total_weight = kruskal(graph)
+    print("\n", "=" * 10, "Result", "=" * 10)
+    print(result)
+    print("\n", "=" * 10, "Total Weight", "=" * 10)
+    print(total_weight)
