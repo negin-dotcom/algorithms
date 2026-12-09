@@ -12,6 +12,7 @@
 - Dijkstra
 - Bellman-Ford
 - Floyd-Warshall
+- Kruskal
 
 ## Data Structures 
 - Stack 
