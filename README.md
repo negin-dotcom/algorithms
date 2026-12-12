@@ -13,6 +13,7 @@
 - Bellman-Ford
 - Floyd-Warshall
 - Kruskal
+- Linear Search
 
 ## Data Structures 
 - Stack 
