@@ -15,6 +15,7 @@
 - Kruskal
 - Linear Search
 - Binary Search
+- Jump Search
 
 ## Data Structures 
 - Stack 
