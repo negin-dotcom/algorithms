@@ -1,3 +1,5 @@
+"""Binary search for sorted arrays."""
+
 def binary_search_iterative(array: list[int], target: int) -> int:
     low = 0
     high = len(array) - 1
