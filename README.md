@@ -14,6 +14,7 @@
 - Floyd-Warshall
 - Kruskal
 - Linear Search
+- Binary Search
 
 ## Data Structures 
 - Stack 
