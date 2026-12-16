@@ -16,6 +16,7 @@
 - Linear Search
 - Binary Search
 - Jump Search
+- Fibonacci Memoization
 
 ## Data Structures 
 - Stack 
