@@ -1,3 +1,5 @@
+"""The array must be sorted in an ascending way."""
+
 import math
 
 def jump_search(numbers: list[int], target: int) -> int:
