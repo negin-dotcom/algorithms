@@ -21,3 +21,4 @@
 ## Data Structures 
 - Stack 
 - Queue
+- Dynamic Array
