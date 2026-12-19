@@ -53,7 +53,7 @@ class DynamicArray:
         if self.is_empty():
             raise IndexError("Pop from empty DynamicArray")
 
-        self.remove(self.size - 1)
+        return self.remove(self.size - 1)
 
     def clear(self):
         self.data = [None] * self.capacity
