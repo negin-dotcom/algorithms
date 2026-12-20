@@ -17,6 +17,7 @@
 - Binary Search
 - Jump Search
 - Fibonacci Memoization
+- Two Sum
 
 ## Data Structures 
 - Stack 
