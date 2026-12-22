@@ -18,8 +18,13 @@ def two_sum_sorted(numbers: list[int], target: int) -> tuple[int, int] | None:
     return None 
 
 
-numbers = [0, 3, 4, 6, 8, 18]
-target = 10
+if __name__ == "__main__":
+    print("\n", "=" * 10, "List", "=" * 10)
+    numbers = [0, 3, 4, 6, 8, 18]
+    target = 10
+    print(numbers)
+    print("target: ", target)
 
-result = two_sum_sorted(numbers, target)
-print(result)
+    print("\n", "=" * 10, "Result", "=" * 10)
+    result = two_sum_sorted(numbers, target)
+    print(result)
