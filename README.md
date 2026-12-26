@@ -24,3 +24,4 @@
 - Queue
 - Dynamic Array
 - Hash Table
+- Binary Search Tree
