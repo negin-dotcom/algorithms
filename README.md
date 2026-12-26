@@ -23,3 +23,4 @@
 - Stack 
 - Queue
 - Dynamic Array
+- Hash Table
