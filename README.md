@@ -18,6 +18,8 @@
 - Jump Search
 - Fibonacci Memoization
 - Two Sum
+- Fibonacci Tabulation
+- Fibonacci Tabulation Optimized
 
 ## Data Structures 
 - Stack 
