@@ -27,3 +27,4 @@
 - Dynamic Array
 - Hash Table
 - Binary Search Tree
+- Min Heap
