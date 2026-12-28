@@ -20,6 +20,7 @@
 - Two Sum
 - Fibonacci Tabulation
 - Fibonacci Tabulation Optimized
+- Kadane
 
 ## Data Structures 
 - Stack 
