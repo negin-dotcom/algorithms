@@ -21,6 +21,7 @@
 - Fibonacci Tabulation
 - Fibonacci Tabulation Optimized
 - Kadane
+- LIS (Longest Increasing Subsequence)
 
 ## Data Structures 
 - Stack 
